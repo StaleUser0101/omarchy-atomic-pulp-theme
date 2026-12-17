@@ -16,18 +16,9 @@ omarchy theme install https://github.com/StaleUser0101/omarchy-atomic-pulp-theme
 
 The theme is installed and activated automatically.
 
+To update Atomic Pulp, run the same installation command again.
+
 Note: Reinstalling Atomic Pulp replaces the existing installed copy. Back up any personal theme modifications before reinstalling.
-
-## Update an existing installation
-
-After refreshing the source checkout, repeat the install command above. Reinstall if you used a development build or changed sources. For a clean installation from the same release history, you can also update just Atomic Pulp with
-
-```sh
-git -C "$HOME/.config/omarchy/themes/atomic-pulp" pull --ff-only
-omarchy theme set atomic-pulp
-```
-
-Reapply the theme after a pull, including after `omarchy theme update`. Omarchy keeps a separate active copy until the theme is applied again. Reselect your preferred scene if the wallpaper changes.
 
 ## Choose a background
 
