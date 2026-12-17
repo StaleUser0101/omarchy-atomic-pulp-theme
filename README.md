@@ -6,16 +6,17 @@ A dark Omarchy theme with cream text on midnight blue, gold accents, and eight o
 
 The preview combines four captures from an isolated Hyprland session running the Omarchy shell. Each panel shows a different wallpaper with the terminal, system monitor, app launcher or editor.
 
-## Install from a local checkout
+## Installation
 
-Run this from the root of a trusted, committed checkout named `omarchy-atomic-pulp-theme`. Omarchy clones the current commit and activates it. Installation replaces any existing user theme named `atomic-pulp`. Save local edits first.
+Install Atomic Pulp directly from GitHub:
 
-```sh
-omarchy theme current
-omarchy theme install "$PWD"
+```bash
+omarchy theme install https://github.com/StaleUser0101/omarchy-atomic-pulp-theme.git
 ```
 
-Note the previous theme and wallpaper before installing. No build is required.
+The theme is installed and activated automatically.
+
+Note: Reinstalling Atomic Pulp replaces the existing installed copy. Back up any personal theme modifications before reinstalling.
 
 ## Update an existing installation
 
