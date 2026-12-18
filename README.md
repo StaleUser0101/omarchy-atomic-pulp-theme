@@ -53,4 +53,5 @@ Open **Super + Shift + Ctrl + Space** and choose your previous theme. To remove 
 
 ## Licensing
 
-Configuration is under MIT. The artwork is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent applicable rights exist. See [LICENSE](LICENSE) for attribution.
+- The theme configuration in [colors.toml](colors.toml) is licensed under the [MIT License](LICENSE).
+- The wallpapers in [backgrounds/](backgrounds/) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent applicable rights exist. See [artwork attribution and reuse](docs/ARTWORK.md) for credit requirements and third-party rights in the desktop preview.
